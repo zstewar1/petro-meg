@@ -1,3 +1,8 @@
+# MOVED
+
+This project has moved to
+[bytemanzer/petro-format](https://github.com/bytemanzer/petro-format)
+
 # Petroglyph Meg file library
 
 MEGA files are a format used by Petroglyph for various games including Star Wars: Empire
